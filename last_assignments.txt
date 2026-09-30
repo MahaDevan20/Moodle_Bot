@@ -10,6 +10,7 @@ Cycle 4 - Broadcast
 Database Web Interface
 Lab Record Final
 Lab Record- draft
+Mini Project
 PROJECT
 Project
 Secure Document Exchange System
