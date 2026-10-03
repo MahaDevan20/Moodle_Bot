@@ -13,3 +13,4 @@ Project
 Lab Record Final
 PROJECT
 Assignment
+Mini Project
