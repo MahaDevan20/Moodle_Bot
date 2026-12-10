@@ -13,6 +13,7 @@ Lab Record Final
 Lab Record- draft
 Mini Project
 PROJECT
+Percentage Quiz - 1 closes
 Project
 Secure Document Exchange System
 What is out-of-band sqli?
